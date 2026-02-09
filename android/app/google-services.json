@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085930552853",
+    "project_id": "ia-caete",
+    "storage_bucket": "ia-caete.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085930552853:android:7964007ba720240bd0981c",
+        "android_client_info": {
+          "package_name": "com.example.app_instrutor_transito"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz23R-4nMiwZ3EtcksaIa6eMWC6vDEd5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
